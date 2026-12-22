@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#101a2c"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#238636"/>
+      <stop offset="100%" stop-color="#3FB950"/>
+    </linearGradient>
+    <linearGradient id="accentPurple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B42BC"/>
+      <stop offset="100%" stop-color="#A371F7"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="accentOrange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="accentTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)" stroke="#21262d" stroke-width="1.5"/>
+
+  <text x="600" y="36" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#8b949e">VERIFIED ENGINEERING IMPACT &amp; DELIVERY METRICS</text>
+
+  <!-- Row 1: 3 Cards -->
+  <!-- Card 1 -->
+  <g transform="translate(28, 56)">
+    <rect width="368" height="84" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect width="368" height="4" rx="2" fill="url(#accentBlue)"/>
+    <text x="22" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800" fill="#58A6FF">3d &#8594; 4h</text>
+    <text x="22" y="64" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">Release Cycle Accelerated</text>
+    <text x="346" y="40" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">Azure Pipelines</text>
+    <text x="346" y="56" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">&amp; GitHub Actions</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(416, 56)">
+    <rect width="368" height="84" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect width="368" height="4" rx="2" fill="url(#accentPurple)"/>
+    <text x="22" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800" fill="#A371F7">2d &#8594; &lt;2h</text>
+    <text x="22" y="64" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">New Env Provisioning</text>
+    <text x="346" y="40" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">Reusable Terraform</text>
+    <text x="346" y="56" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">Across 3 Teams</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(804, 56)">
+    <rect width="368" height="84" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect width="368" height="4" rx="2" fill="url(#accentGreen)"/>
+    <text x="22" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800" fill="#3FB950">50+ Deploys</text>
+    <text x="22" y="64" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">Zero Rollback Failures</text>
+    <text x="346" y="40" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">Production CI/CD</text>
+    <text x="346" y="56" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">20+ TF Configs</text>
+  </g>
+
+  <!-- Row 2: 3 Cards -->
+  <!-- Card 4 -->
+  <g transform="translate(28, 156)">
+    <rect width="368" height="84" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect width="368" height="4" rx="2" fill="url(#accentCyan)"/>
+    <text x="22" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800" fill="#38BDF8">60% &#8595;</text>
+    <text x="22" y="64" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">Pipeline Support Tickets</text>
+    <text x="346" y="40" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">Mentored 5 Engineers</text>
+    <text x="346" y="56" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">in 6 Months</text>
+  </g>
+
+  <!-- Card 5 -->
+  <g transform="translate(416, 156)">
+    <rect width="368" height="84" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect width="368" height="4" rx="2" fill="url(#accentOrange)"/>
+    <text x="22" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800" fill="#FBBF24">~30% &#8594; &lt;8%</text>
+    <text x="22" y="64" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">Build Failure Rate Cut</text>
+    <text x="346" y="40" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">3 Dev &amp; QA Squads</text>
+    <text x="346" y="56" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">in 3 Months</text>
+  </g>
+
+  <!-- Card 6 -->
+  <g transform="translate(804, 156)">
+    <rect width="368" height="84" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect width="368" height="4" rx="2" fill="url(#accentTeal)"/>
+    <text x="22" y="42" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="800" fill="#2DD4BF">65% &#8595;</text>
+    <text x="22" y="64" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">Manual Release Intervention</text>
+    <text x="346" y="40" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">~50% Less Provision</text>
+    <text x="346" y="56" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">Effort via Terraform</text>
+  </g>
+</svg>
