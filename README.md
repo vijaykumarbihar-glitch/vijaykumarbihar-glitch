@@ -31,7 +31,7 @@
     <img src="https://img.shields.io/badge/Architecture_Handbook-Read_Guide-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read Architecture Handbook" />
   </a>
   <a href="https://github.com/vijaykumarbihar-glitch?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-7_Public_Repos-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-8_Public_Repos-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
 
@@ -116,7 +116,7 @@ I specialize in transforming manual infrastructure delivery into **scalable, zer
 | **CI/CD & VCS** | ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) `YAML Pipelines` `Release Mgmt` `Azure Repos` `Git` `Trunk-Based Dev` `JIRA` |
 | **DevSecOps Tools** | `tfsec` `TruffleHog` `TFLint` `Super Linter` `Terratest` `OpenCost` `Drift Detection` |
 | **Observability** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) `Datadog` `Azure Monitor` `Log Analytics` `KQL` `Custom Alerting` |
-| **Containers & OS** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) `Python (Basic)` `Windows Server` |
+| **Containers & OS** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) `Kustomize` `Python (Basic)` `Windows Server` |
 | **Backup & DR** | `Azure Site Recovery (ASR)` `Azure Backup` `Recovery Services Vault` `VM Backup Policies` `LRS / ZRS / GRS` `RTO / RPO` |
 
 ---
@@ -236,13 +236,14 @@ AZFWNetworkRule
 
 | Repository | Description | Key Stack |
 | :--- | :--- | :--- |
-| 🏛️ [**azure-caf-landing-zone-terraform**](https://github.com/vijaykumarbihar-glitch/azure-caf-landing-zone-terraform) | Modular **Azure CAF Landing Zone**: Management Groups, Hub-and-Spoke VNet, peering, Private DNS, Policy & CI checks | `Terraform` `Azure CAF` `TFLint` `tfsec` |
-| 🛡️ [**azure-devsecops-pipelines**](https://github.com/vijaykumarbihar-glitch/azure-devsecops-pipelines) | Shift-left **Azure Pipelines YAML** & **GitHub Actions** templates: `TFLint`, `tfsec`, `TruffleHog`, `Super Linter`, `Terratest`, drift detection & `CODEOWNERS` | `Azure DevOps` `GitHub Actions` `Terratest` |
-| 🔒 [**azure-zero-exposure-paas-terraform**](https://github.com/vijaykumarbihar-glitch/azure-zero-exposure-paas-terraform) | **Zero-public-exposure** PaaS blueprint: Key Vault, ACR, Storage & SQL pattern behind **Private Endpoints** & **Private DNS** | `Terraform` `Private Link` `Security` |
-| 📊 [**azure-observability-opencost-stack**](https://github.com/vijaykumarbihar-glitch/azure-observability-opencost-stack) | **Prometheus + Grafana** (`docker-compose`), **OpenCost** exporter config & **Azure Monitor KQL** cost/security queries | `Prometheus` `Grafana` `OpenCost` `KQL` |
-| 🚨 [**azure-bcdr-automation**](https://github.com/vijaykumarbihar-glitch/azure-bcdr-automation) | **Recovery Services Vault**, VM Backup Policy, **PowerShell** backup health audit, ASR/Traffic Manager/Front Door DR checklist | `Azure Backup` `ASR` `PowerShell` `Terraform` |
-| 🏗️ [**azurepractice**](https://github.com/vijaykumarbihar-glitch/azurepractice) | Modular Terraform practice with reusable `modules/`, `environment/dev/` & GitHub Actions workflow | `Terraform` `Azure` `GitHub Actions` |
-| 🐳 [**docker_practiced**](https://github.com/vijaykumarbihar-glitch/docker_practiced) | Containerization practice workspace focused on Docker workflows & packaging | `Docker` `Containers` |
+| 🐳☸️ [**docker-kubernetes-devops-lab**](https://github.com/vijaykumarbihar-glitch/docker-kubernetes-devops-lab) | Multi-stage hardened **Docker** app, **Kubernetes Kustomize** `dev`/`prod` environments, HPA, NetworkPolicy, Trivy CI & detailed `DOCKER_NOTES.md` / `KUBERNETES_NOTES.md` | `Docker` `Kubernetes` `Kustomize` `Notes` |
+| 🏛️ [**azure-caf-landing-zone-terraform**](https://github.com/vijaykumarbihar-glitch/azure-caf-landing-zone-terraform) | Modular **Azure CAF Landing Zone**: Management Groups, Hub-and-Spoke VNet, peering, Private DNS, Policy, CI checks & `NOTES.md` | `Terraform` `Azure CAF` `TFLint` `tfsec` |
+| 🛡️ [**azure-devsecops-pipelines**](https://github.com/vijaykumarbihar-glitch/azure-devsecops-pipelines) | Shift-left **Azure Pipelines YAML** & **GitHub Actions**: `TFLint`, `tfsec`, `TruffleHog`, `Super Linter`, `Terratest`, drift detection, `CODEOWNERS` & `NOTES.md` | `Azure DevOps` `GitHub Actions` `Terratest` |
+| 🔒 [**azure-zero-exposure-paas-terraform**](https://github.com/vijaykumarbihar-glitch/azure-zero-exposure-paas-terraform) | **Zero-public-exposure** PaaS blueprint: Key Vault, ACR, Storage & SQL pattern behind **Private Endpoints**, **Private DNS** & `NOTES.md` | `Terraform` `Private Link` `Security` |
+| 📊 [**azure-observability-opencost-stack**](https://github.com/vijaykumarbihar-glitch/azure-observability-opencost-stack) | **Prometheus + Grafana** (`docker-compose`), **OpenCost** exporter config, **Azure Monitor KQL** queries & `NOTES.md` | `Prometheus` `Grafana` `OpenCost` `KQL` |
+| 🚨 [**azure-bcdr-automation**](https://github.com/vijaykumarbihar-glitch/azure-bcdr-automation) | **Recovery Services Vault**, VM Backup Policy, **PowerShell** backup audit, ASR/Traffic Manager/Front Door DR checklist & `NOTES.md` | `Azure Backup` `ASR` `PowerShell` `Terraform` |
+| 🏗️ [**azurepractice**](https://github.com/vijaykumarbihar-glitch/azurepractice) | Modular Terraform practice (`modules/`, `environment/dev/`), GitHub Actions workflow & `NOTES.md` | `Terraform` `Azure` `GitHub Actions` |
+| 🐳 [**docker_practiced**](https://github.com/vijaykumarbihar-glitch/docker_practiced) | Containerization practice workspace focused on Docker workflows & `NOTES.md` | `Docker` `Containers` |
 | 📘 [**DEVOPS_ARCHITECTURE_HANDBOOK.md**](./DEVOPS_ARCHITECTURE_HANDBOOK.md) | Deep-dive handbook covering CAF, IPAM/CIDR, Drift YAML, Migration checklists, FinOps, BCDR, KQL & Vendor RACI | `Handbook` `YAML` `KQL` `RACI` |
 
 ---
