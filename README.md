@@ -20,14 +20,17 @@
 
 <!-- QUICK ACTION BUTTONS -->
 <p align="center">
+  <a href="https://www.linkedin.com/in/vijay-kumar-hwl" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="mailto:vijaybihar11992@gmail.com">
+    <img src="https://img.shields.io/badge/Email-vijaybihar11992%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vijay Kumar" />
+  </a>
   <a href="./DEVOPS_ARCHITECTURE_HANDBOOK.md">
     <img src="https://img.shields.io/badge/Architecture_Handbook-Read_Full_Guide-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read Architecture Handbook" />
   </a>
   <a href="https://github.com/vijaykumarbihar-glitch?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-Explore_Code-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-  <a href="#analytics">
-    <img src="https://img.shields.io/badge/GitHub_Analytics-View_Stats-844FBA?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="GitHub Analytics" />
   </a>
 </p>
 
@@ -45,7 +48,8 @@
   <a href="#observability"><b>KQL Toolkit</b></a> &bull;
   <a href="#governance"><b>Vendor &amp; RACI</b></a> &bull;
   <a href="#repos"><b>Repos</b></a> &bull;
-  <a href="#analytics"><b>Analytics</b></a>
+  <a href="#analytics"><b>Analytics</b></a> &bull;
+  <a href="#contact"><b>Contact</b></a>
 </p>
 
 ---
@@ -303,8 +307,22 @@ AZFWNetworkRule
 
 ---
 
+<a id="contact"></a>
+
+## 🤝 Let's Connect & Collaborate
+
+Open to discussing **DevOps & Platform Engineering**, **Enterprise Azure Landing Zones (CAF)**, **100+ application migrations**, **Terraform automation**, and **FinOps / BCDR strategy**.
+
 <div align="center">
 
+<a href="https://www.linkedin.com/in/vijay-kumar-hwl" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-vijay--kumar--hwl-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:vijaybihar11992@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email" />
+</a>
+&nbsp;
 <a href="https://github.com/vijaykumarbihar-glitch">
   <img src="https://img.shields.io/badge/GitHub-Follow_%40vijaykumarbihar--glitch-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
 </a>
@@ -315,6 +333,6 @@ AZFWNetworkRule
 
 <br /><br />
 
-<sub>Built for enterprise scale by <b>Vijay Kumar</b> &bull; DevOps Engineer &amp; Enterprise Azure Cloud Architect</sub>
+<sub>Built for enterprise scale by <b>Vijay Kumar</b> &bull; DevOps Engineer &amp; Enterprise Azure Cloud Architect &bull; <a href="mailto:vijaybihar11992@gmail.com">vijaybihar11992@gmail.com</a></sub>
 
 </div>
