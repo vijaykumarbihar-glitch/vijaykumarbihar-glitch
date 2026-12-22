@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" fill="none">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#101a2c"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#30363d"/>
+      <stop offset="38%" stop-color="#484f58"/>
+      <stop offset="68%" stop-color="#7B42BC"/>
+      <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="250" rx="16" fill="url(#tbg)" stroke="#21262d" stroke-width="1.5"/>
+
+  <text x="600" y="34" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#8b949e">CAREER JOURNEY &#8212; TELECOM TO ENTERPRISE DEVSECOPS</text>
+
+  <!-- Connecting Line -->
+  <line x1="150" y1="90" x2="1050" y2="90" stroke="url(#lineGrad)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Node 1: Metro Telworks -->
+  <circle cx="150" cy="90" r="10" fill="#161b22" stroke="#6e7681" stroke-width="3"/>
+  <rect x="30" y="116" width="240" height="106" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="150" y="140" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">APR 2016 &#8211; OCT 2017</text>
+  <text x="150" y="164" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Metro Telworks Pvt. Ltd.</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" fill="#8b949e">2G/4G Network Optimization</text>
+  <text x="150" y="203" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#6e7681">RF Survey &amp; Parameter Audit</text>
+
+  <!-- Node 2: Brightview Telecom -->
+  <circle cx="450" cy="90" r="10" fill="#161b22" stroke="#8b949e" stroke-width="3"/>
+  <rect x="330" y="116" width="240" height="106" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="450" y="140" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">DEC 2020 &#8211; SEP 2022</text>
+  <text x="450" y="164" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Brightview Telecom</text>
+  <text x="450" y="185" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" fill="#8b949e">4G/2G RF Optimization</text>
+  <text x="450" y="203" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#6e7681">KPI Analysis &amp; LTE CQI Tuning</text>
+
+  <!-- Node 3: TeamLease Digital -->
+  <circle cx="750" cy="90" r="11" fill="#161b22" stroke="#A371F7" stroke-width="3.5"/>
+  <rect x="625" y="116" width="250" height="106" rx="12" fill="#161b22" stroke="#7B42BC" stroke-width="1.2"/>
+  <text x="750" y="140" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" fill="#A371F7">OCT 2022 &#8211; FEB 2025</text>
+  <text x="750" y="164" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">TeamLease Digital</text>
+  <text x="750" y="185" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" fill="#c9d1d9">Cloud &amp; DevOps Engineer</text>
+  <text x="750" y="203" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#8b949e">20+ TF Configs &#8226; 50+ Deploys</text>
+
+  <!-- Node 4: Capgemini (Current) -->
+  <circle cx="1050" cy="90" r="16" fill="#58A6FF" fill-opacity="0.18"/>
+  <circle cx="1050" cy="90" r="11" fill="#58A6FF" stroke="#0d1117" stroke-width="3"/>
+  <rect x="920" y="116" width="252" height="106" rx="12" fill="#132238" stroke="#58A6FF" stroke-width="1.6"/>
+  <rect x="1008" y="106" width="76" height="19" rx="9" fill="#0078D4"/>
+  <text x="1046" y="119" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10" font-weight="700" fill="#ffffff">CURRENT</text>
+  <text x="1046" y="142" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" fill="#58A6FF">FEB 2025 &#8211; PRESENT</text>
+  <text x="1046" y="165" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Capgemini India, Noida</text>
+  <text x="1046" y="186" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" fill="#c9d1d9">DevSecOps &amp; Azure Engineer</text>
+  <text x="1046" y="204" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" fill="#79c0ff">CAF &#8226; Terraform &#8226; OpenCost</text>
+</svg>
