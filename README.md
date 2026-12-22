@@ -2,52 +2,51 @@
 
 <!-- HERO BANNER -->
 <p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Vijay Kumar — DevOps Engineer &amp; Enterprise Azure Architect" />
+  <img src="assets/banner.jpg" width="100%" alt="Vijay Kumar — DevSecOps Engineer &amp; Azure Cloud Architect" />
 </p>
 
 <!-- DYNAMIC TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=860&lines=DevOps+Engineer+%26+Enterprise+Azure+Cloud+Architect;100%2B+Application+Migrations+%7C+Dev+%E2%86%92+UAT+%E2%86%92+Production;Terraform+Landing+Zones+(CAF)+%7C+Drift+Detection+%26+Modules;Trunk-Based+Azure+DevSecOps+%7C+Shift-Left+Security+Gates;Hub-and-Spoke+Networking+%7C+ExpressRoute+%7C+Zero-Trust+RBAC;FinOps+Optimization+%7C+BCDR+(LRS%2FZRS%2FGRS)+%7C+Azure+Monitor+KQL" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=880&lines=DevSecOps+Engineer+%40+Capgemini+%7C+5%2B+Years+Experience;Terraform+IaC+%E2%80%A2+Azure+CAF+Landing+Zones+%E2%80%A2+Hub-and-Spoke;CI%2FCD+Acceleration%3A+Release+Cycle+3+Days+%E2%86%92+4+Hours;Zero-Public-Exposure+PaaS+%7C+Private+Endpoints+%26+Key+Vault;Shift-Left+Security%3A+tfsec+%E2%80%A2+TruffleHog+%E2%80%A2+TFLint+%E2%80%A2+Terratest;OpenCost+FinOps+%E2%80%A2+Prometheus%2FGrafana+%E2%80%A2+Azure+Monitor+KQL" alt="Typing SVG" />
 </a>
 
-<!-- CORE FOCUS BADGES -->
+<!-- EXECUTIVE BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-DevOps_%26_Platform_Engineering-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" alt="DevOps Focus" />
-  <img src="https://img.shields.io/badge/Cloud-Microsoft_Azure_(CAF)-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/IaC-Terraform_Automation-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Scale-100%2B_App_Migrations-238636?style=for-the-badge&logo=githubactions&logoColor=white" alt="100+ App Migrations" />
+  <img src="https://img.shields.io/badge/Role-DevSecOps_Engineer-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" alt="DevSecOps Engineer" />
+  <img src="https://img.shields.io/badge/Company-Capgemini_India-0070AD?style=for-the-badge&logo=capgemini&logoColor=white" alt="Capgemini" />
+  <img src="https://img.shields.io/badge/Experience-5%2B_Years-238636?style=for-the-badge" alt="5+ Years Experience" />
+  <img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Location-Noida%2C_India-844FBA?style=for-the-badge" alt="Noida, India" />
 </p>
 
 <!-- QUICK ACTION BUTTONS -->
 <p align="center">
   <a href="https://www.linkedin.com/in/vijay-kumar-hwl" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-vijay--kumar--hwl-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:vijaybihar11992@gmail.com">
     <img src="https://img.shields.io/badge/Email-vijaybihar11992%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vijay Kumar" />
   </a>
   <a href="./DEVOPS_ARCHITECTURE_HANDBOOK.md">
-    <img src="https://img.shields.io/badge/Architecture_Handbook-Read_Full_Guide-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read Architecture Handbook" />
+    <img src="https://img.shields.io/badge/Architecture_Handbook-Read_Guide-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read Architecture Handbook" />
   </a>
   <a href="https://github.com/vijaykumarbihar-glitch?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore_Code-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-7_Public_Repos-238636?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
 
 <!-- QUICK NAVIGATION BAR -->
 <p align="center">
   <a href="#summary"><b>Summary</b></a> &bull;
+  <a href="#impact"><b>Impact</b></a> &bull;
+  <a href="#experience"><b>Experience</b></a> &bull;
   <a href="#tech-stack"><b>Tech Stack</b></a> &bull;
-  <a href="#caf"><b>CAF</b></a> &bull;
   <a href="#architecture"><b>Architecture</b></a> &bull;
   <a href="#devsecops"><b>DevSecOps</b></a> &bull;
-  <a href="#terraform"><b>Terraform</b></a> &bull;
   <a href="#migrations"><b>Migrations</b></a> &bull;
-  <a href="#finops"><b>FinOps</b></a> &bull;
-  <a href="#bcdr"><b>BCDR</b></a> &bull;
+  <a href="#finops"><b>FinOps &amp; BCDR</b></a> &bull;
   <a href="#observability"><b>KQL Toolkit</b></a> &bull;
-  <a href="#governance"><b>Vendor &amp; RACI</b></a> &bull;
-  <a href="#repos"><b>Repos</b></a> &bull;
+  <a href="#repos"><b>Repositories</b></a> &bull;
   <a href="#analytics"><b>Analytics</b></a> &bull;
   <a href="#contact"><b>Contact</b></a>
 </p>
@@ -60,178 +59,146 @@
 
 ## 📌 Executive Summary
 
-I am a **DevOps Engineer & Enterprise Azure Cloud Architect** focused on automating, securing, governing, and scaling **multi-subscription Azure platforms** and **hybrid on-premises-to-cloud migrations** for **100+ applications** across **Dev, UAT, and Production**.
+I am a **DevSecOps Engineer & Azure Cloud Architect** at **Capgemini Technology Services India, Noida** with **5+ years of experience** spanning **Microsoft Azure, Infrastructure as Code (Terraform), secure CI/CD pipelines, networking, and enterprise cloud governance**.
 
-My engineering approach treats **infrastructure, governance, security, cost, and operations as code** — delivering environments engineered against 12 core standards:
+I specialize in transforming manual infrastructure delivery into **scalable, zero-public-exposure, automated, and cost-optimized platforms** — bridging hands-on DevSecOps engineering with **CAF Landing Zones, cloud migrations, FinOps, BCDR, and team mentoring**.
 
-| | | | |
-| :---: | :---: | :---: | :---: |
-| ⚡ **Scalable** | 🧱 **Robust** | 🔒 **Secure** | ✅ **Reliable** |
-| 📦 **Portable** | ⚖️ **Governed** | 🌐 **Highly Available** | 💰 **Cost-Optimized** |
-| 💾 **Backed Up** | 📊 **Monitored** | 🛡️ **Compliant** | 🤖 **Automated** |
+---
 
-> 📖 **Looking for deep technical runbooks, YAML templates, KQL queries & RACI matrices?**  
-> Explore the full companion guide: [**`DEVOPS_ARCHITECTURE_HANDBOOK.md`**](./DEVOPS_ARCHITECTURE_HANDBOOK.md)
+<a id="impact"></a>
+
+## ⚡ Verified Engineering Impact
+
+<p align="center">
+  <img src="assets/impact-metrics.svg" width="100%" alt="Verified Engineering Impact Metrics" />
+</p>
+
+---
+
+<a id="experience"></a>
+
+## 💼 Career Journey & Experience
+
+<p align="center">
+  <img src="assets/career-timeline.svg" width="100%" alt="Career Timeline — Metro Telworks to Capgemini India" />
+</p>
+
+### **Capgemini Technology Services India, Noida** · *Feb 2025 – Present*
+- Designed and implemented **Azure Landing Zones (CAF)** with **Terraform**, automating **Management Groups, RBAC, Azure Policies, Hub-and-Spoke networking, and shared services**.
+- Engineered CI/CD pipelines on **Azure Pipelines & GitHub Actions**, accelerating average release cycle from **3 days → 4 hours**.
+- Built **reusable Terraform modules** cutting new environment provisioning from **2 days → under 2 hours** across **3 project teams**.
+- Implemented **OpenCost** visibility to surface idle/oversized compute and drive annual Azure cost savings.
+- Automated IaC testing with **Terratest** and mentored **5 engineers**, reducing pipeline support tickets by **60% in 6 months**.
+
+### **TeamLease Digital Private Limited** · *Oct 2022 – Feb 2025*
+- Built and maintained **20+ Terraform configurations** (RGs, VNets, NSGs, VMs) — **~50% reduction** in manual provisioning effort.
+- Supported **50+ production deployments with zero rollback failures**, cutting manual release intervention by **65%**.
+- Integrated shift-left checks using **Super Linter, TFLint & TruffleHog** across **Azure Pipelines & GitHub Actions**.
+- Partnered with **3 dev & QA squads** to cut build failure rates from **~30% → under 8% in 3 months**.
+
+### **Telecom Engineering Foundation** · *Brightview Telecom (2020–2022) & Metro Telworks (2016–2017)*
+- 4G/2G RF Network Optimization, KPI analysis, eNb swaps, LTE CQI tuning, and RF surveys.
+
+**Education:** Bachelor of Engineering (**Electronics & Communication**), *2010 – 2014*
 
 ---
 
 <a id="tech-stack"></a>
 
-## 🛠️ DevOps Ecosystem & Technical Stack
+## 🛠️ Technical Ecosystem & Skills
 
-| Domain | Technologies & Engineering Practices |
+| Domain | Tools, Services & Practices |
 | :--- | :--- |
-| **Cloud & Landing Zones** | ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Entra ID](https://img.shields.io/badge/Entra_ID-00A4EF?style=flat-square&logo=microsoft&logoColor=white) `CAF` `Management Groups` `Azure Policy` `Defender for Cloud` |
-| **IaC & Automation** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) `Reusable Modules` `Remote State` `Drift Detection` `tflint` `checkov` `Infracost` `Custom Data Scripts` |
-| **CI/CD & DevSecOps** | ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) `Trunk-Based Dev` `CODEOWNERS` `Branch Policies` `Secret Scanning` `Rollback Gates` |
-| **Containers & Compute** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) `VMSS` `Middleware Bootstrapping` `Hardened Base Images` |
-| **Networking & Hybrid** | `Hub-and-Spoke` `IPAM & CIDR` `On-Prem Assessment` `Azure Firewall` `UDRs` `Private DNS Zones` `Private Endpoints` `ExpressRoute` `VPN Gateway` |
-| **Observability & FinOps** | `Azure Monitor` `Log Analytics` `KQL` `Azure Resource Graph` `Reserved Capacity` `VM Auto-Shutdown` `Log Ingestion Tuning` |
-| **Resilience & DR** | `LRS` `ZRS` `GRS` `Primary & Secondary Regions` `RTO / RPO` `Backup Retention Policies` |
-| **Delivery & Leadership** | `RFP / RFI` `Technical Evaluation Matrix` `SOW & Milestones` `Escalation Matrix` `RACI` `KT & Upskilling` `Senior Interviews` |
-
----
-
-<a id="caf"></a>
-
-## 🧭 Cloud Adoption Framework (CAF) Strategy
-
-Delivering enterprise cloud transformation end-to-end through **Microsoft CAF**:
-
-| Phase | Strategic Scope | DevOps Execution |
-| :--- | :--- | :--- |
-| **Plan** | Strategy for 100+ apps across Dev, UAT & Prod | Discovery, dependency mapping, assessment, readiness & FinOps targets |
-| **Ready** | Tenant, Management Group & Hybrid foundation | Entra ID RBAC, Hub-and-Spoke IPAM/CIDR, Terraform Landing Zone modules |
-| **Adopt** | Repeatable wave-based workload migrations | Custom data middleware automation, Pre/During/Post checklists, cutover & hypercare |
-| **Govern** | Policy-as-Code & subscription lifecycle | Azure Policy & initiatives, exemption justifications, onboarding & offboarding |
-| **Secure** | Defense-in-depth across all 4 layers | Identity, Network, Governance & Compute hardening + Defender for Cloud |
-| **Manage** | Day-2 SRE, observability & resilience | Azure Monitor KQL, LRS/ZRS/GRS backup, RTO/RPO drills & nightly drift detection |
+| **IaC & Automation** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) `Modular Design` `Remote State` `Workspaces` `Landing Zone Automation` `Custom Data Scripts` |
+| **Microsoft Azure** | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) `Entra ID` `MFA` `PIM` `RBAC` `Management Groups` `CAF` `Azure Policy` `Initiatives` `VM / VMSS` `Managed Identities` |
+| **Networking & Security** | `Hub-and-Spoke` `VNet` `NSG` `Route Tables (UDR)` `Load Balancer` `App Gateway` `Front Door` `Traffic Manager` `Bastion` `VPN Gateway` `Private Endpoints` `Private DNS` |
+| **PaaS (Zero Public Access)** | `Azure SQL Server / DB` `Azure Key Vault (Secrets/Certs/Keys)` `Azure Container Registry (ACR)` `Storage (Blob/File/Queue/Table)` |
+| **CI/CD & VCS** | ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) `YAML Pipelines` `Release Mgmt` `Azure Repos` `Git` `Trunk-Based Dev` `JIRA` |
+| **DevSecOps Tools** | `tfsec` `TruffleHog` `TFLint` `Super Linter` `Terratest` `OpenCost` `Drift Detection` |
+| **Observability** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) `Datadog` `Azure Monitor` `Log Analytics` `KQL` `Custom Alerting` |
+| **Containers & OS** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) `Python (Basic)` `Windows Server` |
+| **Backup & DR** | `Azure Site Recovery (ASR)` `Azure Backup` `Recovery Services Vault` `VM Backup Policies` `LRS / ZRS / GRS` `RTO / RPO` |
 
 ---
 
 <a id="architecture"></a>
 
-## 🏗️ Enterprise Architecture Blueprint
-
-### Tenant Hierarchy, Entra ID & Hub-and-Spoke Networking
+## 🏗️ Enterprise CAF & Hub-and-Spoke Architecture
 
 ```mermaid
 flowchart TD
-    ENTRA["Microsoft Entra ID<br/>(Users, Security Groups, RBAC, Least Privilege)"] --> ROOT["Tenant Root Management Group"]
-    ROOT --> PLAT["Platform MG<br/>(Identity, Connectivity, Management)"]
-    ROOT --> LZ["Application / Landing Zone MG<br/>(Dev, UAT, Prod Subscriptions)"]
-    ROOT --> SBX["Sandbox MG<br/>(Isolated & Budget-Capped)"]
-    ROOT --> DEC["Decommissioned MG<br/>(Quarantine & Offboarding)"]
+    ENTRA["Microsoft Entra ID<br/>(MFA, PIM, Groups, RBAC, Least Privilege)"] --> ROOT["Tenant Root Management Group"]
+    ROOT --> PLAT["Platform MG<br/>(Identity, Management, Connectivity)"]
+    ROOT --> LZ["Landing Zones MG<br/>(Dev, UAT, Prod Subscriptions)"]
+    ROOT --> SBX["Sandbox MG"]
+    ROOT --> DEC["Decommissioned MG"]
 
-    PLAT --> HUB["Hub VNet (IPAM / Non-Overlapping CIDR)<br/>Azure Firewall • Centralized Inspection<br/>Controlled Egress • Private DNS Zones"]
+    PLAT --> HUB["Hub VNet (IPAM / Non-Overlapping CIDR)<br/>Azure Firewall • Bastion • Private DNS Zones"]
     ONPREM["On-Premises Datacenter<br/>(CIDR Assessed)"] <-->|"ExpressRoute / VPN Gateway"| HUB
-    HUB <-->|"VNet Peering + UDRs"| DEV["Spoke VNet: Dev<br/>(Auto-Shutdown • Private Endpoints)"]
-    HUB <-->|"VNet Peering + UDRs"| UAT["Spoke VNet: UAT<br/>(Parity • Private Endpoints)"]
-    HUB <-->|"VNet Peering + UDRs"| PROD["Spoke VNet: Prod<br/>(VMSS • Primary & Secondary Regions)"]
+    HUB <-->|"VNet Peering + UDRs"| DEV["Spoke: Dev<br/>(Auto-Shutdown • Private Endpoints)"]
+    HUB <-->|"VNet Peering + UDRs"| UAT["Spoke: UAT<br/>(Parity • Private Endpoints)"]
+    HUB <-->|"VNet Peering + UDRs"| PROD["Spoke: Prod<br/>(VMSS • Zero Public Exposure PaaS)"]
 ```
 
-- **Governance Controls**: Clear tenant & subscription boundaries, Platform vs. Application subscription design, Azure Policy & initiative assignments, Defender for Cloud, documented **policy exemptions with justifications**, and standardized **subscription onboarding / offboarding**.
-- **Networking Controls**: On-premises CIDR assessment, IPAM discipline, Hub-and-Spoke peering, UDR & Firewall rules, Private DNS Zones, Private Endpoints, VPN Gateway & ExpressRoute.
+- **CAF Pillars:** `Plan` · `Ready` · `Adopt` · `Govern` · `Secure` · `Manage`
+- **Zero-Public-Exposure PaaS:** SQL, Key Vault, ACR & Storage locked exclusively behind Private Endpoints & Private DNS Zones.
+- **Enterprise Governance:** Policy initiatives, documented policy exemptions with justifications, subscription onboarding & offboarding.
 
 ---
 
 <a id="devsecops"></a>
 
-## 🛡️ Trunk-Based Azure DevSecOps Pipeline
-
-### End-to-End CI/CD & Shift-Left Flow
+## 🛡️ Shift-Left DevSecOps Pipeline Blueprint
 
 ```mermaid
 flowchart LR
-    FB["Short-Lived Feature Branch"] --> PR["Mandatory PR<br/>No Delete main • CODEOWNERS<br/>Max/Required Reviewers"]
-    PR --> VAL["Parallel Validate & Test<br/>fmt • validate • tflint<br/>Secret Scan • Checkov • Cost"]
-    VAL --> BUILD["Build Stage<br/>Immutable tfplan Artifact"]
-    BUILD --> GATE["Manual Approval Gate<br/>(UAT / Prod)"]
-    GATE --> APPLY["Apply Stage<br/>Deploy Verified Plan"]
-    APPLY --> OPS["Nightly Drift Detection<br/>& Tested Rollback Path"]
+    FB["Short-Lived Branch"] --> PR["Mandatory PR<br/>No Delete main • CODEOWNERS"]
+    PR --> VAL["Parallel Security & Quality<br/>TFLint • tfsec • TruffleHog • Super Linter"]
+    VAL --> TEST["Terratest & OpenCost Diff"]
+    TEST --> BUILD["Immutable tfplan Artifact"]
+    BUILD --> GATE["Manual Approval (UAT / Prod)"]
+    GATE --> APPLY["Apply + Rollback & Drift Detection"]
 ```
-
-### Defense-in-Depth Security Matrix
-
-| Security Layer | Controls Implemented |
-| :--- | :--- |
-| **Identity Level** | Entra ID group-based RBAC, least-privilege access, scoped pipeline service principals, zero standing vendor admin |
-| **Networking Level** | Hub-and-Spoke isolation, centralized Azure Firewall inspection, UDR forced tunneling, controlled egress, Private Endpoints |
-| **Governance Level** | MG-level Azure Policy & initiatives, Microsoft Defender for Cloud, auditable policy exemptions with justifications |
-| **Compute & Pipeline** | Hardened custom data middleware scripts, encrypted remote state, secret scanning, IaC linting & manual approval gates |
-
----
-
-<a id="terraform"></a>
-
-## ⚙️ Terraform Landing Zone Engineering
-
-| Practice | Implementation Standard |
-| :--- | :--- |
-| **Remote State Security** | Private backend storage, **least-privilege RBAC**, **encryption at rest**, state locking & versioning |
-| **Modular Architecture** | Reusable, versioned Terraform modules across networking, governance, compute & monitoring |
-| **Quality & Security Gates** | Formatting, validation, `tflint`, secret scanning, automated testing & cost estimation on every PR |
-| **Change Safety** | Reusable YAML templates (`Validate & Test → Build → Deploy → Apply → Rollback`) with parallel jobs & manual approvals |
-| **Drift Detection** | Scheduled pipelines running `terraform plan -detailed-exitcode` to catch out-of-band console changes |
-| **Bootstrapping** | Idempotent **middleware setup via custom data scripts** |
 
 ---
 
 <a id="migrations"></a>
 
-## 🔄 Cloud Migration Factory (100+ Applications)
+## 🔄 Cloud Migration Factory & Vendor Governance
 
 ```mermaid
 flowchart LR
-    D["Discovery<br/>& Inventory"] --> A["Assessment<br/>& Strategy"] --> R["Readiness<br/>& Landing Zone"] --> PRE["Pre-Migration<br/>Checklist"] --> CUT["Cutover<br/>Execution"] --> POST["Post-Migration<br/>Checklist"] --> HC["Hypercare<br/>& KT Handover"]
+    D["Discovery"] --> A["Assessment"] --> R["Readiness"] --> PRE["Pre-Check"] --> CUT["Cutover"] --> POST["Post-Check"] --> HC["Hypercare & RACI"]
 ```
 
-| Stage | Key Gate Criteria |
-| :--- | :--- |
-| **Pre-Migration** | App owner sign-off, target VNet/UDR/Firewall/PE verified, source backup confirmed, DNS TTL lowered, rollback tested |
-| **During Migration** | Change freeze, final delta sync, middleware custom data run, smoke & security checks, Go/No-Go gate, controlled cutover |
-| **Post-Migration** | Azure Monitor telemetry live, LRS/ZRS/GRS backups active, Defender compliance green, temp resources cleaned, Hypercare closed |
+- **Checklists:** Pre-Migration (backups, CIDR, firewall/PE, DNS TTL), During-Migration (change freeze, custom data scripts, smoke tests, Go/No-Go), Post-Migration (monitoring, Defender score, FinOps cleanup, Hypercare & KT).
+- **Vendor & Team Leadership:** `RFP / RFI`, Technical Evaluation Matrix, SOW/Deliverables/Acceptance Criteria, Escalation Matrix, least-privilege vendor access, weekly reviews, milestone sign-offs, RACI handover, upskilling & senior interviews.
 
 ---
 
 <a id="finops"></a>
 
-## 💰 FinOps Cost Optimization Engine
+## 💰 FinOps Optimization & BCDR Resilience
 
-| FinOps Lever | Engineering Action |
+| FinOps Cost Optimization | BCDR & High Availability |
 | :--- | :--- |
-| **Idle & Orphaned Assets** | Continuously detect and remove idle resources and **unattached disks** |
-| **Right-Sizing Compute** | Identify and downsize **oversized VMs/compute** using actual utilization telemetry |
-| **Log Ingestion Control** | Filter noisy telemetry and cut **unnecessary log ingestion** costs in Azure Monitor |
-| **Automated Scheduling** | Enforce **auto-shutdown & auto-start** schedules on Dev/UAT VMs |
-| **Commitment Discounts** | Optimize steady-state Prod workloads with **Reserved Capacity** |
-| **Backup Lifecycle** | Tune **backup retention periods** to match real compliance & business needs |
-
----
-
-<a id="bcdr"></a>
-
-## 🚨 Backup, Disaster Recovery & High Availability (BCDR)
-
-| Tier | Redundancy | Compute HA | Region Strategy | Recovery Targets |
-| :--- | :---: | :---: | :---: | :---: |
-| **Tier 1 (Critical Prod)** | **GRS / GZRS** | **VMSS** (Multi-AZ) | Primary + Secondary Region | Strict low **RTO / RPO** |
-| **Tier 2 (Standard Prod)** | **ZRS** | **VMSS** / Multi-VM | Primary + Warm DR | Balanced **RTO / RPO** |
-| **Tier 3 (Dev / UAT / Non-Crit)** | **LRS** | Single VM + Scheduled | Primary Region | Standard **RTO / RPO** |
+| **OpenCost** visibility & annual optimization | **Azure Site Recovery (ASR)** & cross-region DR |
+| Idle resources, **unattached disks** & oversized VMs | **Recovery Services Vault** & VM backup policies |
+| Cutting unnecessary **Log Analytics ingestion** | Storage redundancy: **LRS / ZRS / GRS** |
+| **Auto-shutdown / auto-start** for Dev & UAT VMs | **VMSS** across AZs + **Front Door / Traffic Manager** |
+| **Reserved Capacity** & tuned backup retention | Defined & tested **RTO / RPO** targets |
 
 ---
 
 <a id="observability"></a>
 
-## 📊 Azure Monitor & KQL Observability Toolkit
-
-Centralized metrics, diagnostics, log analytics, and proactive alerting powered by **Azure Monitor**.
+## 📊 Azure Monitor & KQL Quick-Win Toolkit
 
 <details>
 <summary><b>Click to expand practical KQL & Azure Resource Graph queries</b></summary>
 
 ```kusto
-// 1) FinOps: Find unattached managed disks (Azure Resource Graph)
+// 1) FinOps: Unattached managed disks (Azure Resource Graph)
 Resources
 | where type == "microsoft.compute/disks"
 | where properties.diskState == "Unattached"
@@ -240,7 +207,7 @@ Resources
 ```
 
 ```kusto
-// 2) FinOps: Top billable Log Analytics tables driving ingestion cost
+// 2) FinOps: Top billable Log Analytics tables (30 days)
 Usage
 | where TimeGenerated > ago(30d) and IsBillable == true
 | summarize TotalGB = round(sum(Quantity) / 1024, 2) by DataType
@@ -249,7 +216,7 @@ Usage
 ```
 
 ```kusto
-// 3) SecOps: Azure Firewall denied egress / traffic drops (last 24h)
+// 3) SecOps: Azure Firewall denied traffic (24h)
 AZFWNetworkRule
 | where TimeGenerated > ago(24h) and Action == "Deny"
 | summarize DeniedCount = count() by SourceIp, DestinationIp, DestinationPort, Protocol
@@ -257,36 +224,26 @@ AZFWNetworkRule
 | take 15
 ```
 
-> Full query pack (including Azure Policy non-compliance) is in [`DEVOPS_ARCHITECTURE_HANDBOOK.md`](./DEVOPS_ARCHITECTURE_HANDBOOK.md#10-azure-monitor--kql-observability-toolkit).
+> Full handbook: [**`DEVOPS_ARCHITECTURE_HANDBOOK.md`**](./DEVOPS_ARCHITECTURE_HANDBOOK.md)
 
 </details>
 
 ---
 
-<a id="governance"></a>
-
-## 🤝 Vendor Management, Transitions & Team Leadership
-
-| Area | Scope & Execution |
-| :--- | :--- |
-| **Task Assignment & SOW** | **Scope, Deliverables, Acceptance Criteria, Sprints, Dependencies, Risks, Commercials, Accountability & SOW** |
-| **RFP / RFI & Procurement** | **Technical Evaluation Matrix**, architecture capability assessment, and commercial proposal reviews |
-| **Risk & Access Control** | **Escalation Matrix design** and **least-privilege** vendor environment access |
-| **Delivery Cadence** | Weekly reviews, retrospective calls, formal **deliverable sign-off**, and **milestone-based payments** |
-| **Transitions & KT** | Version-controlled **documentation handover**, **RACI matrices**, and structured **KT sessions** |
-| **Team Growth** | **Team management & upskilling strategy** plus leading **senior-level technical interviews** |
-
----
-
 <a id="repos"></a>
 
-## 📂 Featured Repositories & Handbook
+## 📂 Featured Repositories (CV-Backed Portfolio)
 
-| Resource | Description | Stack |
+| Repository | Description | Key Stack |
 | :--- | :--- | :--- |
-| 📘 [**DEVOPS_ARCHITECTURE_HANDBOOK.md**](./DEVOPS_ARCHITECTURE_HANDBOOK.md) | Complete reference handbook: CAF, MG hierarchy, IPAM, Terraform Drift YAML, DevSecOps pipeline blueprint, Migration checklists, FinOps, BCDR, KQL & Vendor RACI | `Architecture` `Runbooks` `KQL` `YAML` |
-| 🏗️ [**azurepractice**](https://github.com/vijaykumarbihar-glitch/azurepractice) | Modular Terraform repository structured with reusable `modules/`, environment separation (`environment/dev/`), and GitHub Actions workflow automation | `Terraform` `Azure` `GitHub Actions` |
-| 🐳 [**docker_practiced**](https://github.com/vijaykumarbihar-glitch/docker_practiced) | Containerization practice workspace focused on Docker workflows and packaging | `Docker` `Containers` |
+| 🏛️ [**azure-caf-landing-zone-terraform**](https://github.com/vijaykumarbihar-glitch/azure-caf-landing-zone-terraform) | Modular **Azure CAF Landing Zone**: Management Groups, Hub-and-Spoke VNet, peering, Private DNS, Policy & CI checks | `Terraform` `Azure CAF` `TFLint` `tfsec` |
+| 🛡️ [**azure-devsecops-pipelines**](https://github.com/vijaykumarbihar-glitch/azure-devsecops-pipelines) | Shift-left **Azure Pipelines YAML** & **GitHub Actions** templates: `TFLint`, `tfsec`, `TruffleHog`, `Super Linter`, `Terratest`, drift detection & `CODEOWNERS` | `Azure DevOps` `GitHub Actions` `Terratest` |
+| 🔒 [**azure-zero-exposure-paas-terraform**](https://github.com/vijaykumarbihar-glitch/azure-zero-exposure-paas-terraform) | **Zero-public-exposure** PaaS blueprint: Key Vault, ACR, Storage & SQL pattern behind **Private Endpoints** & **Private DNS** | `Terraform` `Private Link` `Security` |
+| 📊 [**azure-observability-opencost-stack**](https://github.com/vijaykumarbihar-glitch/azure-observability-opencost-stack) | **Prometheus + Grafana** (`docker-compose`), **OpenCost** exporter config & **Azure Monitor KQL** cost/security queries | `Prometheus` `Grafana` `OpenCost` `KQL` |
+| 🚨 [**azure-bcdr-automation**](https://github.com/vijaykumarbihar-glitch/azure-bcdr-automation) | **Recovery Services Vault**, VM Backup Policy, **PowerShell** backup health audit, ASR/Traffic Manager/Front Door DR checklist | `Azure Backup` `ASR` `PowerShell` `Terraform` |
+| 🏗️ [**azurepractice**](https://github.com/vijaykumarbihar-glitch/azurepractice) | Modular Terraform practice with reusable `modules/`, `environment/dev/` & GitHub Actions workflow | `Terraform` `Azure` `GitHub Actions` |
+| 🐳 [**docker_practiced**](https://github.com/vijaykumarbihar-glitch/docker_practiced) | Containerization practice workspace focused on Docker workflows & packaging | `Docker` `Containers` |
+| 📘 [**DEVOPS_ARCHITECTURE_HANDBOOK.md**](./DEVOPS_ARCHITECTURE_HANDBOOK.md) | Deep-dive handbook covering CAF, IPAM/CIDR, Drift YAML, Migration checklists, FinOps, BCDR, KQL & Vendor RACI | `Handbook` `YAML` `KQL` `RACI` |
 
 ---
 
@@ -296,12 +253,12 @@ AZFWNetworkRule
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=vijaykumarbihar-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="165" alt="Vijay Kumar GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=vijaykumarbihar-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="165" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijaykumarbihar-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" alt="Top Languages" />
 
 <br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vijaykumarbihar-glitch&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=vijaykumarbihar-glitch&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
 
 </div>
 
@@ -311,7 +268,7 @@ AZFWNetworkRule
 
 ## 🤝 Let's Connect & Collaborate
 
-Open to discussing **DevOps & Platform Engineering**, **Enterprise Azure Landing Zones (CAF)**, **100+ application migrations**, **Terraform automation**, and **FinOps / BCDR strategy**.
+Open to discussing **DevSecOps Engineering**, **Azure CAF Landing Zones**, **Terraform automation**, **Cloud Migrations**, **FinOps & BCDR**.
 
 <div align="center">
 
@@ -320,19 +277,15 @@ Open to discussing **DevOps & Platform Engineering**, **Enterprise Azure Landing
 </a>
 &nbsp;
 <a href="mailto:vijaybihar11992@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email" />
+  <img src="https://img.shields.io/badge/Email-Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 &nbsp;
 <a href="https://github.com/vijaykumarbihar-glitch">
-  <img src="https://img.shields.io/badge/GitHub-Follow_%40vijaykumarbihar--glitch-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
-</a>
-&nbsp;
-<a href="./DEVOPS_ARCHITECTURE_HANDBOOK.md">
-  <img src="https://img.shields.io/badge/Handbook-DevOps_%26_Azure_Guide-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="DevOps Handbook" />
+  <img src="https://img.shields.io/badge/GitHub-Follow_%40vijaykumarbihar--glitch-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <br /><br />
 
-<sub>Built for enterprise scale by <b>Vijay Kumar</b> &bull; DevOps Engineer &amp; Enterprise Azure Cloud Architect &bull; <a href="mailto:vijaybihar11992@gmail.com">vijaybihar11992@gmail.com</a></sub>
+<sub>Built by <b>Vijay Kumar</b> &bull; DevSecOps Engineer @ Capgemini India, Noida &bull; <a href="mailto:vijaybihar11992@gmail.com">vijaybihar11992@gmail.com</a></sub>
 
 </div>
